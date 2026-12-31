@@ -1,0 +1,6 @@
+# Per-user Xcode settings and local builds
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcarchive
+*.ipa
